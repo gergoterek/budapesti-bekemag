@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#113625">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/site.css?v=87561d64d5">
+<link rel="stylesheet" href="../assets/site.css?v=4b388474a4">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="hu_HU">
 <meta property="og:site_name" content="Budapesti Békemag">
@@ -36,31 +36,48 @@
   <p class="crumbs"><a href="../">Kezdőlap</a> › Hírlevél</p>
   <h1>Iratkozz fel a hírlevelünkre</h1>
   <p class="lead">Fontos dolgokról írunk: általában heti 1-2 levelet küldünk az aktuális programjainkról és meditációinkról, hogy egyetlen közös estéről se maradj le. A hírlevél ingyenes, és bármikor leiratkozhatsz.</p>
-  <div class="btns"><a class="btn gold" href="https://docs.google.com/forms/d/e/1FAIpQLScQ3NI2g20hce-Bm3tKj5RXK_Z2kMxSUwzB00revH752ltZ_w/viewform?usp=pp_url&amp;entry.2125610101=M%C3%A9g+nem" rel="noopener">Feliratkozom</a><a class="btn light" href="#hogyan">Hogyan működik?</a></div>
+  <div class="btns"><a class="btn gold" href="#urlap">Feliratkozom</a></div>
 </div></section>
-<section class="wrap sec" id="mit-kapsz">
+<section class="wrap sec nl-sec">
+  <form class="card nl-form" id="urlap" data-newsletter-form novalidate
+  data-action="https://docs.google.com/forms/d/e/1FAIpQLScQ3NI2g20hce-Bm3tKj5RXK_Z2kMxSUwzB00revH752ltZ_w/formResponse" data-fallback="https://docs.google.com/forms/d/e/1FAIpQLScQ3NI2g20hce-Bm3tKj5RXK_Z2kMxSUwzB00revH752ltZ_w/viewform"
+  data-name="entry.1550990945" data-email="entry.2028119021" data-district="entry.483576619" data-heard="entry.869369392"
+  data-follows="entry.1604659576" data-teams="entry.1059476367" data-programme="entry.1134893052"
+  data-newsletter="entry.2125610101" data-no="Még nem">
+  <div class="nl-grid">
+    <label class="fld"><span>A teljes neved <b>*</b></span><input type="text" name="name" autocomplete="name" required></label>
+    <label class="fld"><span>Az e-mail-címed <b>*</b></span><input type="email" name="email" autocomplete="email" inputmode="email" required></label>
+  </div>
+  <label class="fld"><span>Melyik kerületben meditálnál személyesen? <b>*</b></span><input type="text" name="district" required>
+    <small>Ha több is jó, írd be mindet. Ha Budapesten kívül laksz, a település nevét.</small></label>
+  <fieldset class="fld" data-need="heard"><legend>Honnan hallottál rólunk? <b>*</b></legend>
+    <div class="chips"><label class="chip-check"><input type="checkbox" name="heard" value="A YouTube-csatornáról (Békemeditáció minden nap)"><span>YouTube</span></label><label class="chip-check"><input type="checkbox" name="heard" value="A Facebookon (oldal, csoport vagy esemény)"><span>Facebook</span></label><label class="chip-check"><input type="checkbox" name="heard" value="A Messenger-közösségből"><span>Messenger-közösség</span></label><label class="chip-check"><input type="checkbox" name="heard" value="Ismerőstől, baráttól"><span>Ismerőstől, baráttól</span></label><label class="chip-check"><input type="checkbox" name="heard" value="Plakátról, szórólapról"><span>Plakát, szórólap</span></label><label class="chip-check"><input type="checkbox" name="heard" value="Egy alkalmunkon, a helyszínen"><span>Egy alkalmunkon</span></label><label class="chip-check"><input type="checkbox" name="heard" value="Internetes keresésből, a honlapunkról"><span>Keresés, honlap</span></label><label class="chip-check"><input type="checkbox" name="heard_other_on"><span>Máshonnan</span></label><input class="other-text" type="text" name="heard_other" placeholder="Honnan?" aria-label="Honnan hallottál rólunk?" hidden></div></fieldset>
+  <fieldset class="fld" data-need="follows"><legend>Hol követsz minket? <b>*</b></legend>
+    <div class="chips"><label class="chip-check"><input type="checkbox" name="follows" value="A YouTube-csatornán (Békemeditáció minden nap)"><span>YouTube</span></label><label class="chip-check"><input type="checkbox" name="follows" value="A Facebookon (a Budapesti Békemag oldala vagy csoportja)"><span>Facebook</span></label><label class="chip-check"><input type="checkbox" name="follows" value="A Messenger-közösségben (Beszélgetőszoba, Hirdetőfal)"><span>Messenger</span></label><label class="chip-check"><input type="checkbox" name="follows" value="A hírlevelünkben, e-mailben"><span>Hírlevél</span></label><label class="chip-check"><input type="checkbox" name="follows" value="Még sehol"><span>Még sehol</span></label></div></fieldset>
+  <fieldset class="fld"><legend>Milyen programra jönnél szívesen a meditáció előtt?</legend>
+    <small>Ezek voltak eddig. Jelöld be, amit szívesen látnál, akár gyakrabban is.</small>
+    <div class="chips"><label class="chip-check"><input type="checkbox" name="prog" value="Körtánc"><span>Körtánc</span></label><label class="chip-check"><input type="checkbox" name="prog" value="Filmvetítés és beszélgetés, például a háláról"><span>Filmvetítés és beszélgetés, például a háláról</span></label><label class="chip-check"><input type="checkbox" name="prog" value="Önismereti beszélgetés"><span>Önismereti beszélgetés</span></label><label class="chip-check"><input type="checkbox" name="prog" value="Ünnepi hangolódás gyertyagyújtással, teával"><span>Ünnepi hangolódás gyertyagyújtással, teával</span></label><label class="chip-check"><input type="checkbox" name="prog" value="Spiráljárás"><span>Spiráljárás</span></label><label class="chip-check"><input type="checkbox" name="prog" value="Vendég meditációvezető"><span>Vendég meditációvezető</span></label><label class="chip-check"><input type="checkbox" name="prog" value="Közösségi nap, túra, piknik"><span>Közösségi nap, túra, piknik</span></label></div>
+    <textarea name="wish" rows="3" placeholder="Mi lenne még jó? Helyszínötlet, kérdés, üzenet" aria-label="Mi lenne még jó? Helyszínötlet, kérdés, üzenet"></textarea></fieldset>
+  <fieldset class="fld"><legend>Segítenél nekünk?</legend>
+    <small>Nem kötelező. Ha bejelölsz valamit, megkeresünk.</small>
+    <div class="chips"><label class="chip-check"><input type="checkbox" name="teams" value="Eseményszervező csapat: közösségi napok, adventi vasárnapok, vendégelőadók estjei"><span>🎉 Események szervezése</span></label><label class="chip-check"><input type="checkbox" name="teams" value="Kommunikációs csapat: Facebook-események és posztok, hírlevél, plakátok, fotók az alkalmakról"><span>📣 Posztok, hírlevél, plakátok</span></label><label class="chip-check"><input type="checkbox" name="teams" value="Térteremtő csapat: helyszínek keresése, házigazdaként egy-egy este nyitása és zárása"><span>🏠 Helyszínek, házigazdaság</span></label><label class="chip-check"><input type="checkbox" name="teams" value="Bevonó csapat: az új érkezők és az új önkéntesek fogadása, az első feladat megtalálása"><span>🤝 Új érkezők fogadása</span></label><label class="chip-check"><input type="checkbox" name="teams" value="Háttércsapat: kontaktok, naptár, jelentkezések; ami a háttérben fut, hogy a többiek dolgozhassanak"><span>🗂️ Háttérmunka: kontaktok, naptár</span></label><label class="chip-check"><input type="checkbox" name="teams" value="Egy-egy alkalmon segítenék: teafőzés, a terem berendezése, telekocsi"><span>🫖 Egy-egy estén: tea, berendezés, telekocsi</span></label></div></fieldset>
+  <p class="nl-error" role="alert" hidden></p>
+  <div class="nl-send"><button class="btn main" type="submit">Feliratkozom</button>
+    <small>Heti 1-2 levelet küldünk. Az adataidat csak a szervezők látják, és bármikor leiratkozhatsz.</small></div>
+</form>
+<div class="card nl-done" id="koszonjuk" hidden tabindex="-1">
+  <div class="ic" aria-hidden="true">🙏</div>
+  <div><h2>Köszönjük, feliratkoztál!</h2>
+  <p>A következő heti levéllel már te is megkapod a programot. Addig is gyere el egy <a href="../#alkalmak">közös estére</a>, vagy csatlakozz a <a href="https://m.me/cm/_kln8Pe01XXd4Qo1/" rel="noopener">Messenger-közösségünkhöz</a>.</p></div>
+</div>
+  <p class="note">Leiratkozni minden levél alján egy kattintással lehet. Adattörlést a <a href="mailto:budapestibekemag@gmail.com">budapestibekemag@gmail.com</a> címen kérhetsz.</p>
+</section>
+<section class="wrap sec tight" id="mit-kapsz">
   <div class="sec-h"><h2>Mit kapsz a levelekben?</h2></div>
   <div class="grid">
     <div class="card pillar"><div class="ic">📅</div><div><h3>A heti programot</h3><p>Hol és mikor meditálunk személyesen Budapesten és a környéken, jelentkezési linkkel.</p></div></div>
-    <div class="card pillar"><div class="ic">🌿</div><div><h3>A különleges alkalmakat</h3><p>Közösségi napok, vendégelőadók, adventi esték: elsőként értesülsz róluk.</p></div></div>
+    <div class="card pillar"><div class="ic">🌿</div><div><h3>A különleges alkalmakat</h3><p>Körtánc, filmvetítés, ünnepi esték, vendég meditációvezetők: elsőként értesülsz róluk.</p></div></div>
     <div class="card pillar"><div class="ic">🕯️</div><div><h3>Az esti közös meditációt</h3><p>Minden este 20:22-kor élőben a <a href="https://www.youtube.com/@Bekemeditaciomindennap" rel="noopener">YouTube-on</a>, ahonnan éppen vagy.</p></div></div>
-  </div>
-</section>
-<section class="wrap sec tight" id="hogyan">
-  <div class="sec-h"><h2>Így iratkozol fel</h2><p>Pár perc az egész.</p></div>
-  <ol class="steps">
-    <li><b>Nyisd meg az űrlapot</b><p>Kattints a <a href="https://docs.google.com/forms/d/e/1FAIpQLScQ3NI2g20hce-Bm3tKj5RXK_Z2kMxSUwzB00revH752ltZ_w/viewform?usp=pp_url&amp;entry.2125610101=M%C3%A9g+nem" rel="noopener">Feliratkozom</a> gombra. Egy rövid Google-űrlap nyílik meg.</p></li>
-    <li><b>Válaszolj néhány kérdésre</b><p>A neved, hogy melyik kerületben meditálnál, és honnan ismersz minket. Ezekből tudjuk, hol érdemes új alkalmat szerveznünk.</p></li>
-    <li><b>Írd be az e-mail-címed</b><p>A hírlevél kérdésénél a <strong>Még nem</strong> már be van jelölve. A következő oldalon válaszd a <strong>Szívesen feliratkozom</strong> lehetőséget, és add meg a címed. Figyelj a pontos címre, mert egy elírt címre nem érkezik meg a levél.</p></li>
-    <li><b>Készen is vagy</b><p>A következő heti levéllel már te is megkapod a programot.</p></li>
-  </ol>
-  <div class="btns"><a class="btn main" href="https://docs.google.com/forms/d/e/1FAIpQLScQ3NI2g20hce-Bm3tKj5RXK_Z2kMxSUwzB00revH752ltZ_w/viewform?usp=pp_url&amp;entry.2125610101=M%C3%A9g+nem" rel="noopener">Feliratkozom a hírlevélre</a></div>
-  <p class="note">Az adataidat csak a szervezők látják. Leiratkozni minden levél alján egy kattintással lehet. Adattörlést a <a href="mailto:budapestibekemag@gmail.com">budapestibekemag@gmail.com</a> címen kérhetsz.</p>
-</section>
-<section class="wrap sec tight">
-  <div class="card letter-cta">
-    <div class="ic" aria-hidden="true">💬</div>
-    <div><h2>Messengerezel?</h2><p>A <a href="https://m.me/cm/_kln8Pe01XXd4Qo1/" rel="noopener">Messenger-közösségünkben</a> is minden alkalomról szólunk.</p></div>
   </div>
 </section>
 </main>
@@ -94,6 +111,6 @@
   </div>
   <div class="foot-bottom">Az alkalmak ingyenesek, és mindenkit szeretettel várunk. Frissítve: 2026. december 1.</div>
 </footer>
-<script src="../assets/site.js?v=ec00b7a235" defer></script>
+<script src="../assets/site.js?v=b8bfd47aec" defer></script>
 </body>
 </html>
