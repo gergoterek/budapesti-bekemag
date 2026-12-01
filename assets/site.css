@@ -317,3 +317,10 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
   .card{box-shadow:none;border-color:#ccc}
   .rules{grid-template-columns:1fr 1fr}
 }
+/* newsletter card (home and /hirlevel/, 2026-12-01) */
+.letter-cta{display:flex;align-items:center;gap:18px;padding:22px 24px;border-left:4px solid var(--gold-2)}
+.letter-cta .ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--gold-3);font-size:1.5rem}
+.letter-cta h2{margin:0 0 4px;font-size:1.3rem}
+.letter-cta p{margin:0}
+.letter-cta>div:nth-child(2){flex:1}
+@media (max-width:640px){.letter-cta{flex-wrap:wrap}.letter-cta .btn{width:100%;text-align:center}}
