@@ -347,6 +347,8 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
 .bpmap .labels text.r-planned{fill:var(--blue)}
 .bpmap .vnames text{font:700 19px var(--sans);fill:var(--deep);paint-order:stroke;stroke:rgba(255,253,246,.92);stroke-width:5px;stroke-linejoin:round;pointer-events:none;transition:opacity .2s ease}
 .bpmap .vnames .end{text-anchor:end}
+.bpmap .vnames text{opacity:0}.bpmap .vnames text.hov,.bpmap .vnames text.sel{opacity:1}
+.bpmap .labels .townlab{font:italic 600 18px var(--serif)}.bpmap .labels .townlab.on{font-size:19px}
 .bpmap .vnames .mid{text-anchor:middle;font-size:16px}
 .bpmap .vnames .r-planned{fill:var(--blue);font-style:italic}
 .bpmap .vnames .town{font:italic 600 15px var(--serif);fill:var(--muted)}
@@ -361,12 +363,12 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
 .bpmap .pin.sel .dot{fill:var(--gold-2)}
 .bpmap .pin:focus-visible{outline:none}
 @keyframes pinpulse{0%{r:8;opacity:.9}80%,100%{r:24;opacity:0}}
-.bpmap.has-sel .dist.on:not(.sel) path,.bpmap.has-sel .pin:not(.sel),.bpmap.has-sel .vname:not(.sel){opacity:.45}
-.bpmap[data-filter="weekly"] .dist.on:not(.r-weekly) path,.bpmap[data-filter="weekly"] .pin:not(.r-weekly),.bpmap[data-filter="weekly"] .vname:not(.r-weekly),
-.bpmap[data-filter="biweekly"] .dist.on:not(.r-biweekly) path,.bpmap[data-filter="biweekly"] .pin:not(.r-biweekly),.bpmap[data-filter="biweekly"] .vname:not(.r-biweekly),
-.bpmap[data-filter="monthly"] .dist.on:not(.r-monthly) path,.bpmap[data-filter="monthly"] .pin:not(.r-monthly),.bpmap[data-filter="monthly"] .vname:not(.r-monthly),
-.bpmap[data-filter="occasional"] .dist.on:not(.r-occasional) path,.bpmap[data-filter="occasional"] .pin:not(.r-occasional),.bpmap[data-filter="occasional"] .vname:not(.r-occasional),
-.bpmap[data-filter="planned"] .dist.on:not(.r-planned) path,.bpmap[data-filter="planned"] .pin:not(.r-planned),.bpmap[data-filter="planned"] .vname:not(.r-planned){opacity:.22}
+.bpmap.has-sel .dist.on:not(.sel) path,.bpmap.has-sel .pin:not(.sel){opacity:.45}
+.bpmap[data-filter="weekly"] .dist.on:not(.r-weekly) path,.bpmap[data-filter="weekly"] .pin:not(.r-weekly),
+.bpmap[data-filter="biweekly"] .dist.on:not(.r-biweekly) path,.bpmap[data-filter="biweekly"] .pin:not(.r-biweekly),
+.bpmap[data-filter="monthly"] .dist.on:not(.r-monthly) path,.bpmap[data-filter="monthly"] .pin:not(.r-monthly),
+.bpmap[data-filter="occasional"] .dist.on:not(.r-occasional) path,.bpmap[data-filter="occasional"] .pin:not(.r-occasional),
+.bpmap[data-filter="planned"] .dist.on:not(.r-planned) path,.bpmap[data-filter="planned"] .pin:not(.r-planned){opacity:.22}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:8px;padding:7px 13px 7px 9px;border-radius:999px;border:1.5px solid var(--frame);background:var(--paper);font:600 .88rem/1.2 var(--sans);color:var(--deep);cursor:pointer;transition:background .15s ease,border-color .15s ease}
 .chip:hover{border-color:var(--gold-2)}

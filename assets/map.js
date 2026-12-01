@@ -105,8 +105,17 @@
 
   // a small label under the mouse (computers only; on phones the tap opens the card)
   if (window.matchMedia('(hover: hover)').matches) {
+    // the venue names stay hidden until the pointer is on their district or pin (Gergő, 2026-12-01)
+    function hover(a) {
+      var d = a && a.getAttribute('data-d'), v = a && a.getAttribute('data-v');
+      all('.vname').forEach(function (t) {
+        var id = t.getAttribute('data-for'), c = venueById(id);
+        t.classList.toggle('hov', !!a && (v ? id === v : !!c && c.getAttribute('data-district') === d));
+      });
+    }
     svg.addEventListener('mousemove', function (ev) {
       var a = ev.target.closest('a');
+      hover(a);
       if (!a) { tip.hidden = true; return; }
       var label = a.getAttribute('aria-label').split(': ');
       tip.innerHTML = '';
@@ -117,7 +126,7 @@
       tip.style.top = (ev.clientY - r.top + 14) + 'px';
       tip.hidden = false;
     });
-    svg.addEventListener('mouseleave', function () { tip.hidden = true; });
+    svg.addEventListener('mouseleave', function () { tip.hidden = true; hover(null); });
   }
 
   fromHash(false);
