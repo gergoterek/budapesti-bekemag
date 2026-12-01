@@ -19,9 +19,11 @@
 
   function mark(districtId, venueId) {
     all('.dist').forEach(function (a) { a.classList.toggle('sel', !!districtId && a.getAttribute('data-d') === districtId); });
-    all('.pin').forEach(function (a) {
-      var c = venueById(a.getAttribute('data-v'));
-      var hit = venueId ? a.getAttribute('data-v') === venueId : (!!districtId && c && c.getAttribute('data-district') === districtId);
+    // pins and the venue names on the map light up with their venue or district
+    all('.pin, .vname').forEach(function (a) {
+      var id = a.getAttribute('data-v') || a.getAttribute('data-for');
+      var c = venueById(id);
+      var hit = venueId ? id === venueId : (!!districtId && !!c && c.getAttribute('data-district') === districtId);
       a.classList.toggle('sel', hit);
     });
     svg.classList.toggle('has-sel', !!(districtId || venueId));

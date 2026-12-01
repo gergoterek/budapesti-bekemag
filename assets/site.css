@@ -343,8 +343,15 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
 .bpmap .labels text{font:600 17px var(--sans);fill:#9B9682;text-anchor:middle;dominant-baseline:central;pointer-events:none}
 .bpmap .labels text.on{font-weight:800;font-size:19px;fill:var(--deep)}
 .bpmap .labels text.r-weekly,.bpmap .labels text.r-biweekly{fill:#fff}
-.bpmap .towns text{font:italic 600 19px var(--serif);fill:var(--muted);text-anchor:end;pointer-events:none}
+.bpmap .r-planned path{fill:#D6E4EF}.bpmap .r-planned:hover path{fill:#C4D7E6}
+.bpmap .labels text.r-planned{fill:var(--blue)}
+.bpmap .vnames text{font:700 19px var(--sans);fill:var(--deep);paint-order:stroke;stroke:rgba(255,253,246,.92);stroke-width:5px;stroke-linejoin:round;pointer-events:none;transition:opacity .2s ease}
+.bpmap .vnames .end{text-anchor:end}
+.bpmap .vnames .mid{text-anchor:middle;font-size:16px}
+.bpmap .vnames .r-planned{fill:var(--blue);font-style:italic}
+.bpmap .vnames .town{font:italic 600 15px var(--serif);fill:var(--muted)}
 .bpmap .pin{cursor:pointer}
+.bpmap .pin.r-planned .dot{stroke:var(--blue);stroke-dasharray:4 3}
 .bpmap .pin .hit{fill:transparent}
 .bpmap .pin .dot{fill:#fff;stroke:var(--deep);stroke-width:4;transition:r .15s ease}
 .bpmap .pin.r-monthly .dot,.bpmap .pin.r-occasional .dot{stroke:var(--gold)}
@@ -354,11 +361,12 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
 .bpmap .pin.sel .dot{fill:var(--gold-2)}
 .bpmap .pin:focus-visible{outline:none}
 @keyframes pinpulse{0%{r:8;opacity:.9}80%,100%{r:24;opacity:0}}
-.bpmap.has-sel .dist.on:not(.sel) path,.bpmap.has-sel .pin:not(.sel){opacity:.45}
-.bpmap[data-filter="weekly"] .dist.on:not(.r-weekly) path,.bpmap[data-filter="weekly"] .pin:not(.r-weekly),
-.bpmap[data-filter="biweekly"] .dist.on:not(.r-biweekly) path,.bpmap[data-filter="biweekly"] .pin:not(.r-biweekly),
-.bpmap[data-filter="monthly"] .dist.on:not(.r-monthly) path,.bpmap[data-filter="monthly"] .pin:not(.r-monthly),
-.bpmap[data-filter="occasional"] .dist.on:not(.r-occasional) path,.bpmap[data-filter="occasional"] .pin:not(.r-occasional){opacity:.22}
+.bpmap.has-sel .dist.on:not(.sel) path,.bpmap.has-sel .pin:not(.sel),.bpmap.has-sel .vname:not(.sel){opacity:.45}
+.bpmap[data-filter="weekly"] .dist.on:not(.r-weekly) path,.bpmap[data-filter="weekly"] .pin:not(.r-weekly),.bpmap[data-filter="weekly"] .vname:not(.r-weekly),
+.bpmap[data-filter="biweekly"] .dist.on:not(.r-biweekly) path,.bpmap[data-filter="biweekly"] .pin:not(.r-biweekly),.bpmap[data-filter="biweekly"] .vname:not(.r-biweekly),
+.bpmap[data-filter="monthly"] .dist.on:not(.r-monthly) path,.bpmap[data-filter="monthly"] .pin:not(.r-monthly),.bpmap[data-filter="monthly"] .vname:not(.r-monthly),
+.bpmap[data-filter="occasional"] .dist.on:not(.r-occasional) path,.bpmap[data-filter="occasional"] .pin:not(.r-occasional),.bpmap[data-filter="occasional"] .vname:not(.r-occasional),
+.bpmap[data-filter="planned"] .dist.on:not(.r-planned) path,.bpmap[data-filter="planned"] .pin:not(.r-planned),.bpmap[data-filter="planned"] .vname:not(.r-planned){opacity:.22}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:8px;padding:7px 13px 7px 9px;border-radius:999px;border:1.5px solid var(--frame);background:var(--paper);font:600 .88rem/1.2 var(--sans);color:var(--deep);cursor:pointer;transition:background .15s ease,border-color .15s ease}
 .chip:hover{border-color:var(--gold-2)}
@@ -369,7 +377,9 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
 .sw{display:inline-block;flex:none;width:16px;height:16px;border-radius:5px;border:1px solid rgba(17,54,37,.15)}
 .sw.r-weekly{background:#174631}.sw.r-biweekly{background:#5E9470}.sw.r-monthly{background:#D2AE60}
 .sw.r-occasional{background:repeating-linear-gradient(45deg,#D9B46E 0 3px,#F7EBCF 3px 7px)}
+.sw.r-planned{background:#D6E4EF;border:1.5px dashed var(--blue)}
 .sw.none{background:#F3EEE1}
+.legend-note{margin:14px 0 0;font-size:.86rem;color:var(--muted)}
 .mapnote{margin:6px 2px 0;font-size:.74rem;color:var(--muted);text-align:right}
 .maptip{position:absolute;z-index:5;pointer-events:none;background:var(--deep);color:var(--paper);padding:7px 11px;border-radius:10px;font-size:.84rem;line-height:1.3;box-shadow:var(--shadow);max-width:240px}
 .maptip b{display:block}.maptip span{color:var(--gold-3)}
@@ -405,4 +415,6 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
   .chip{padding:6px 10px 6px 7px;font-size:.82rem}
   .bpmap .labels text{font-size:21px}.bpmap .labels text.on{font-size:24px}
   .bpmap .pin .dot{stroke-width:5}
+  .bpmap .vnames text{font-size:27px;stroke-width:7px}
+  .bpmap .vnames .mid,.bpmap .vnames .town{font-size:23px}
 }
