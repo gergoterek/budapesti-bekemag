@@ -68,12 +68,15 @@
     });
     form.addEventListener('submit', function (ev) {
       ev.preventDefault();
-      var name = val('name'), email = val('email'), district = val('district');
+      // districts are chips since 2026-12-01; a town outside Budapest goes beside them, all in one answer
+      var districts = checked('district'), outside = val('district_other');
+      if (outside) { districts.push(outside); }
+      var name = val('name'), email = val('email'), district = districts.join(', ');
       var heard = checked('heard'), follows = checked('follows');
       var heardOther = other && other.checked ? val('heard_other') : '';
       if (name.split(/\s+/).filter(Boolean).length < 2) { return fail('Kérjük, a teljes neved írd be (vezeték- és keresztnév).', form.querySelector('[name=name]')); }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { return fail('Kérjük, nézd meg az e-mail-címed: így nem érkezne meg a levél.', form.querySelector('[name=email]')); }
-      if (!district) { return fail('Kérjük, írd be, melyik kerületben meditálnál.', form.querySelector('[name=district]')); }
+      if (!district) { return fail('Kérjük, jelöld be, melyik kerületben meditálnál (vagy írd be a településed).', form.querySelector('[data-need=district]')); }
       if (!heard.length && !heardOther) { return fail('Kérjük, jelöld be, honnan hallottál rólunk.', form.querySelector('[data-need=heard]')); }
       if (other && other.checked && !heardOther) { return fail('Kérjük, írd be, honnan hallottál rólunk.', otherText); }
       if (!follows.length) { return fail('Kérjük, jelöld be, hol követsz minket (vagy azt, hogy még sehol).', form.querySelector('[data-need=follows]')); }

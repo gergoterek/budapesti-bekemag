@@ -420,33 +420,44 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
   .bpmap .vnames text{font-size:27px;stroke-width:7px}
   .bpmap .vnames .mid,.bpmap .vnames .town{font-size:23px}
 }
-/* newsletter form on /hirlevel/ (2026-12-01) */
-.nl-sec{padding-top:36px}
-.nl-form,.nl-done{padding:26px 28px;max-width:860px;margin:0 auto}
-.nl-grid{display:grid;gap:16px;grid-template-columns:1fr 1fr}
-.fld{display:block;margin:0 0 20px;border:0;padding:0;min-width:0}
-.fld>span,.fld legend{display:block;font-weight:700;color:var(--deep);margin:0 0 6px;padding:0}
+/* newsletter form on /hirlevel/: design 7 of mockups/newsletter-mockups.html, compact (2026-12-01) */
+.nl-hero .phero-in{padding-top:30px;padding-bottom:34px}
+.nl-sec{padding-top:28px}
+.nl-steps{display:grid;grid-template-columns:1fr 34px 1fr;gap:8px;align-items:start}
+.nl-step{padding:18px 20px}
+.nl-step-h{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+.nl-step-h h2{margin:0;font-size:1.25rem}
+.stepn{flex:none;width:32px;height:32px;border-radius:50%;background:var(--deep);color:var(--gold-2);display:grid;place-items:center;font:700 1rem var(--serif)}
+.opt{font:600 .72rem var(--sans);color:var(--gold);background:var(--gold-3);border-radius:999px;padding:3px 9px}
+.nl-arrow{align-self:center;text-align:center;font-size:1.8rem;color:var(--gold-2)}
+.nl-grid{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.fld{display:block;margin:0 0 12px;border:0;padding:0;min-width:0}
+.fld>span,.fld legend{display:block;font-weight:700;color:var(--deep);font-size:.92rem;margin:0 0 5px;padding:0}
+.fld legend small{font-weight:400;color:var(--muted);font-size:.8rem;margin-left:4px}
 .fld b{color:var(--gold)}
-.fld small{display:block;color:var(--muted);font-size:.88rem;margin:-2px 0 8px}
-.fld input[type=text],.fld input[type=email],.fld textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:1.5px solid var(--frame);border-radius:12px;padding:11px 14px}
-.fld textarea{margin-top:10px;resize:vertical}
-.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--gold-2);box-shadow:0 0 0 3px rgba(201,169,97,.25)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
+.fld input[type=text],.fld input[type=email]{width:100%;font:inherit;font-size:.95rem;color:var(--ink);background:#fff;border:1.5px solid var(--frame);border-radius:10px;padding:8px 12px}
+.fld input:focus{outline:none;border-color:var(--gold-2);box-shadow:0 0 0 3px rgba(201,169,97,.25)}
+.fld input.mini{display:block;width:230px;max-width:100%;margin-top:6px;font-size:.84rem;padding:5px 12px;border-radius:999px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
 .chip-check{position:relative;cursor:pointer}
 .chip-check input{position:absolute;opacity:0;width:1px;height:1px}
-.chip-check span{display:inline-block;padding:8px 14px;border:1.5px solid var(--frame);border-radius:999px;background:#fff;font-size:.93rem;transition:background .15s,border-color .15s}
-.chip-check span::before{content:"";display:inline-block;width:.9em;height:.9em;margin-right:7px;border:1.5px solid var(--gold-2);border-radius:4px;vertical-align:-1px}
+.chip-check span{display:inline-block;padding:4px 10px;border:1.5px solid var(--frame);border-radius:999px;background:#fff;font-size:.84rem;line-height:1.35;transition:background .15s,border-color .15s}
 .chip-check input:checked+span{background:var(--deep);border-color:var(--deep);color:var(--paper)}
-.chip-check input:checked+span::before{background:var(--gold-2);border-color:var(--gold-2);box-shadow:inset 0 0 0 2px var(--deep)}
 .chip-check input:focus-visible+span{box-shadow:0 0 0 3px rgba(201,169,97,.45)}
-.fld input.other-text{margin-top:8px}
+.chips.districts{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}
+.chips.districts span{display:block;text-align:center;padding:4px 0}
+.team-info{list-style:none;margin:0 0 8px;padding:8px 12px;display:grid;grid-template-columns:1fr 1fr;gap:3px 14px;background:var(--cream);border-radius:10px;font-size:.8rem;line-height:1.35;color:var(--muted)}
+.team-info span{margin-right:4px}
+.team-info b{color:var(--deep);font-weight:700}
+.fld small.after{display:block;color:var(--muted);font-size:.8rem;margin-top:5px}
 .fld input.bad{border-color:var(--rust)}
 fieldset.bad .chip-check span{border-color:var(--rust)}
-.nl-error{background:#fbeee6;color:#7a3416;border-radius:12px;padding:10px 14px;margin:0 0 14px}
-.nl-send{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
-.nl-send small{color:var(--muted);font-size:.88rem;flex:1;min-width:220px}
-.nl-sec .note{max-width:860px;margin:14px auto 0}
-.nl-done{display:flex;gap:18px;align-items:flex-start;border-left:4px solid var(--gold-2)}
+.nl-error{background:#fbeee6;color:#7a3416;border-radius:10px;padding:8px 12px;margin:0 0 10px;font-size:.9rem}
+.nl-send{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px}
+.nl-send small{color:var(--muted);font-size:.8rem;flex:1;min-width:200px}
+.nl-sec .note{margin:12px 0 0;font-size:.88rem}
+.nl-done{display:flex;gap:18px;align-items:flex-start;border-left:4px solid var(--gold-2);padding:24px 26px;max-width:760px;margin:0 auto}
 .nl-done .ic{flex:none;width:56px;height:56px;border-radius:14px;display:grid;place-items:center;background:var(--gold-3);font-size:1.6rem}
 .nl-done h2{margin:0 0 6px}
-@media (max-width:640px){.nl-grid{grid-template-columns:1fr;gap:0}.nl-form,.nl-done{padding:20px 16px}.nl-send .btn{width:100%}}
+@media (max-width:900px){.nl-steps{grid-template-columns:1fr}.nl-arrow{transform:rotate(90deg);line-height:1}}
+@media (max-width:640px){.nl-grid{grid-template-columns:1fr;gap:0}.nl-step{padding:16px 14px}.chips.districts{grid-template-columns:repeat(6,1fr)}.team-info{grid-template-columns:1fr}.nl-send .btn{width:100%}}
